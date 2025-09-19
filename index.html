@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday Rong!</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/style.css" />
+    <style>
+      body {
+        background: linear-gradient(-45deg, #cce0ff, #e6f2ff, #b3d1ff, #d9ecff);
+        background-size: 400% 400%;
+        animation: gradientShift 15s ease infinite;
+        font-family: "Roboto", sans-serif;
+        overflow-x: hidden;
+      }
+      @keyframes gradientShift {
+        0% {
+          background-position: 0% 50%;
+        }
+        50% {
+          background-position: 100% 50%;
+        }
+        100% {
+          background-position: 0% 50%;
+        }
+      }
+      .hero {
+        background: url("https://images.unsplash.com/photo-1603570419960-6f3b2d4f7f3b?auto=format&fit=crop&w=1400&q=80")
+          center/cover no-repeat;
+        color: white;
+        padding: 100px 20px;
+        text-align: center;
+        position: relative;
+      }
+      .hero::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 123, 255, 0.6);
+        z-index: 0;
+      }
+      .hero-content {
+        position: relative;
+        z-index: 1;
+      }
+      .hero h1 {
+        font-family: "Pacifico", cursive;
+        font-size: 3rem;
+      }
+      .card {
+        border: none;
+        border-radius: 15px;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      }
+      .btn-custom {
+        background-color: #007bff;
+        color: white;
+        border-radius: 30px;
+        padding: 10px 25px;
+      }
+      .footer {
+        text-align: center;
+        padding: 30px;
+        background-color: #f0f8ff;
+        font-size: 0.9rem;
+        color: #555;
+      }
+      .balloons {
+        position: fixed;
+        bottom: -100px;
+        width: 100%;
+        z-index: 0;
+      }
+      .balloon {
+        position: absolute;
+        width: 50px;
+        animation: floatUp 10s infinite ease-in;
+      }
+      @keyframes floatUp {
+        0% {
+          bottom: -100px;
+          opacity: 0;
+        }
+        50% {
+          opacity: 1;
+        }
+        100% {
+          bottom: 100vh;
+          opacity: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="hero">
+      <div class="hero-content">
+        <h1 id="typewriter" class="display-5 fw-bold"></h1>
+        <br />
+
+        <p class="lead">Born on September 20, 2005</p>
+        <p>IU University | Engineering Doctor 💙</p>
+      </div>
+    </div>
+
+    <div class="container my-5">
+      <h2 class="text-center mb-4">📸</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="photo-frame">
+            <img
+              src="image/474475116_122187916748165403_7459145721454776449_n.jpg"
+              class="img-fluid rounded"
+              alt="Rong 1"
+            />
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="photo-frame">
+            <img
+              src="image/474588524_122187918800165403_424706886391174784_n.jpg"
+              class="img-fluid rounded"
+              alt="Rong 2"
+            />
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="photo-frame">
+            <img
+              src="image/480208018_122191269728165403_2887901013883299839_n.jpg"
+              class="img-fluid rounded"
+              alt="Rong 3"
+            />
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="photo-frame">
+            <img
+              src="image/535149767_122223484550165403_3388053482903862049_n.jpg"
+              class="img-fluid rounded"
+              alt="Rong 4"
+            />
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="photo-frame">
+            <img
+              src="image/548333079_1371488084977459_1344918238039679282_n.jpg"
+              class="img-fluid rounded"
+              alt="Rong 5"
+            />
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="photo-frame">
+            <img
+              src="image/photo_2025-08-19_21-56-37.jpg"
+              class="img-fluid rounded"
+              alt="Rong 6"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container my-5">
+      <div class="row justify-content-center">
+        <div class="col-md-8">
+          <div class="card text-center p-4">
+            <h3 class="mb-3">Your Favorite Color: Blue 💙</h3>
+            <p class="mb-4">
+              Wishing you a day filled with joy, laughter, and all the things
+              you love!
+            </p>
+            <button
+              class="btn btn-custom"
+              data-bs-toggle="modal"
+              data-bs-target="#surpriseModal"
+            >
+              Click for a Surprise
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Surprise Modal -->
+    <div
+      class="modal fade"
+      id="surpriseModal"
+      tabindex="-1"
+      aria-labelledby="surpriseModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content text-center p-4 position-relative">
+          <h4 class="modal-title mb-3" id="surpriseModalLabel">
+            🎉 Surprise for RongChanSaksith!
+          </h4>
+          <img
+            src="https://i.pinimg.com/originals/cb/85/83/cb85836f8a876a46aeebb4c819614323.gif"
+            class="img-fluid rounded mb-3"
+            alt="Birthday GIF"
+          />
+          <p class="lead">
+            You're amazing, SakSith! 💙<br />Keep shining as an engineer doctor!
+          </p>
+          <canvas
+            id="confettiCanvas"
+            style="
+              position: absolute;
+              top: 0;
+              left: 0;
+              width: 100%;
+              height: 100%;
+              pointer-events: none;
+            "
+          ></canvas>
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating Balloons -->
+    <div class="balloons">
+      <img
+        src="/image/474475116_122187916748165403_7459145721454776449_n.jpg"
+        class="balloon"
+        style="left: 10%"
+      />
+      <img
+        src="/image/474588524_122187918800165403_424706886391174784_n.jpg"
+        class="balloon"
+        style="left: 30%"
+      />
+      <img
+        src="image/480208018_122191269728165403_2887901013883299839_n.jpg"
+        class="balloon"
+        style="left: 50%"
+      />
+      <img
+        src="image/photo_2025-08-19_21-56-37.jpg"
+        class="balloon"
+        style="left: 70%"
+      />
+    </div>
+
+    <div class="footer">Made with 💙 for Rong Chansaksith by PanQ</div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script>
+      const text = "🎉 Happy Birthday RongChanSaksith!";
+      let i = 0;
+
+      function typeWriter() {
+        if (i < text.length) {
+          document.getElementById("typewriter").innerHTML += text.charAt(i);
+          i++;
+          setTimeout(typeWriter, 100);
+        } else {
+          setTimeout(() => {
+            document.getElementById("typewriter").innerHTML = "";
+            i = 0;
+            typeWriter();
+          }, 2000); // Pause before restarting
+        }
+      }
+
+      window.onload = typeWriter;
+
+      // Confetti on modal open
+      const surpriseModal = document.getElementById("surpriseModal");
+      surpriseModal.addEventListener("shown.bs.modal", () => {
+        const duration = 2 * 1000;
+        const end = Date.now() + duration;
+
+        (function frame() {
+          confetti({
+            particleCount: 5,
+            angle: 60,
+            spread: 55,
+            origin: { x: 0 },
+            colors: ["#007bff", "#00cfff", "#ffffff"],
+          });
+          confetti({
+            particleCount: 5,
+            angle: 120,
+            spread: 55,
+            origin: { x: 1 },
+            colors: ["#007bff", "#00cfff", "#ffffff"],
+          });
+
+          if (Date.now() < end) {
+            requestAnimationFrame(frame);
+          }
+        })();
+      });
+    </script>
+  </body>
+</html>
