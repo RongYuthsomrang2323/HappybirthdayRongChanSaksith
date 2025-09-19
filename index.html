@@ -106,6 +106,15 @@
     <div class="hero">
       <div class="hero-content">
         <h1 id="typewriter" class="display-5 fw-bold"></h1>
+
+        <div class="container my-5 text-center">
+          ⏳
+          <div
+            class="mb-3"
+            id="countdown"
+            style="font-size: 2rem; font-weight: bold; color: #ff0000"
+          ></div>
+        </div>
         <br />
 
         <p class="lead">Born on September 20, 2005</p>
@@ -306,6 +315,31 @@
           }
         })();
       });
+
+      function updateCountdown() {
+        const targetDate = new Date("September 20, 2025 00:00:00").getTime();
+        const now = new Date().getTime();
+        const distance = targetDate - now;
+
+        if (distance < 0) {
+          document.getElementById("countdown").innerHTML =
+            "🎉 It's Rong's Birthday!";
+          return;
+        }
+
+        const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        const hours = Math.floor(
+          (distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)
+        );
+        const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+        document.getElementById(
+          "countdown"
+        ).innerHTML = `${days}d ${hours}h ${minutes}m ${seconds}s`;
+      }
+
+      setInterval(updateCountdown, 1000);
     </script>
   </body>
 </html>
